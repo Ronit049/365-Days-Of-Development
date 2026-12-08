@@ -41,3 +41,33 @@ You do not need to master every language at once. Pick one primary language for 
 
 **Rule:** Understanding and being able to explain a solution is more valuable than collecting code snippets.
 077649 54699
+## Core Concepts
+- Variables and constants
+- Data types and type conversion
+- Operators and expressions
+- Conditional statements
+- Loops and nested loops
+- Functions and recursion
+- Scope and lifetime of variables
+- Input and output handling
+- Error handling
+- Memory basics
+
+## Problem-Solving Techniques
+- Understand the problem statement
+- Identify inputs and expected outputs
+- Break problems into smaller tasks
+- Write pseudocode
+- Draw flowcharts
+- Identify edge cases
+- Optimize the solution
+- Analyze time and space complexity
+
+## Complexity Analysis
+- O(1) – Constant
+- O(log n) – Logarithmic
+- O(n) – Linear
+- O(n log n) – Linearithmic
+- O(n²) – Quadratic
+- O(2ⁿ) – Exponential
+- O(n!) – Factorial
