@@ -71,3 +71,40 @@ You do not need to master every language at once. Pick one primary language for 
 - O(n²) – Quadratic
 - O(2ⁿ) – Exponential
 - O(n!) – Factorial
+## Advanced Python
+- List, dictionary, and set comprehensions
+- Lambda functions
+- Map, filter, and reduce
+- Iterators and generators
+- Decorators
+- Context managers
+- Regular expressions
+- Modules and packages
+- Virtual environments
+- Multithreading and multiprocessing
+- Asyncio and asynchronous programming
+- API development
+- Working with JSON
+- Environment variables
+
+## Python Libraries
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Requests
+- BeautifulSoup
+- Flask
+- FastAPI
+- Streamlit
+- Pytest
+
+## Python Practice Projects
+1. Password Generator
+2. Expense Tracker
+3. Weather Application
+4. File Organizer
+5. Web Scraper
+6. REST API
+7. Student Management System
+8. AI Chatbot
