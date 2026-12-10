@@ -108,3 +108,42 @@ You do not need to master every language at once. Pick one primary language for 
 6. REST API
 7. Student Management System
 8. AI Chatbot
+## Advanced C++
+- References and pointers
+- Dynamic memory allocation
+- Stack and heap memory
+- Constructors and destructors
+- Inheritance and polymorphism
+- Function overloading
+- Operator overloading
+- Templates
+- Exception handling
+- Lambda expressions
+- Smart pointers
+- Move semantics
+- File handling
+
+## C++ STL
+- vector
+- array
+- string
+- pair
+- stack
+- queue
+- deque
+- set
+- multiset
+- map
+- unordered_map
+- unordered_set
+- priority_queue
+- algorithms
+- iterators
+
+## C++ Practice Projects
+1. Banking System
+2. Library Management System
+3. Student Record Manager
+4. Tic-Tac-Toe
+5. Contact Management System
+6. Inventory Management System
