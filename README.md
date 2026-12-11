@@ -147,3 +147,65 @@ You do not need to master every language at once. Pick one primary language for 
 4. Tic-Tac-Toe
 5. Contact Management System
 6. Inventory Management System
+## HTML
+- Semantic HTML
+- Forms and validation
+- Tables
+- Multimedia
+- SEO basics
+- Accessibility
+
+## CSS
+- Selectors and specificity
+- Box model
+- Flexbox
+- CSS Grid
+- Positioning
+- Transitions and animations
+- Media queries
+- Responsive design
+- CSS variables
+
+## JavaScript
+- Variables and data types
+- Functions and closures
+- Arrays and objects
+- DOM manipulation
+- Event handling
+- ES6+ features
+- Promises
+- Async/Await
+- Fetch API
+- Local Storage
+- Error handling
+- Modules
+
+## Frontend Development
+- React.js
+- Components
+- Props and State
+- Hooks
+- React Router
+- Context API
+- Tailwind CSS
+- API integration
+
+## Backend Development
+- Node.js
+- Express.js
+- FastAPI
+- REST APIs
+- Authentication
+- JWT
+- Middleware
+- Database integration
+
+## Web Development Projects
+1. Personal Portfolio
+2. To-Do Application
+3. Weather Dashboard
+4. Blog Website
+5. E-Commerce Website
+6. URL Shortener
+7. Authentication System
+8. Real-Time Chat Application
