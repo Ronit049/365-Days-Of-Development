@@ -209,3 +209,22 @@ You do not need to master every language at once. Pick one primary language for 
 6. URL Shortener
 7. Authentication System
 8. Real-Time Chat Application
+
+# Developer Principles
+
+1. Code every day, even if only for 30 minutes.
+2. Understand before memorizing.
+3. Prefer problem-solving over copying solutions.
+4. Write clean and readable code.
+5. Learn debugging instead of immediately searching for answers.
+6. Build projects alongside learning theory.
+7. Use GitHub to document your progress.
+8. Revise old concepts regularly.
+9. Read documentation.
+10. Learn to explain your code.
+11. Focus on consistency rather than speed.
+12. Never stop experimenting with new technologies.
+
+## Golden Rule
+
+Learn → Practice → Build → Debug → Document → Revise → Repeat.
