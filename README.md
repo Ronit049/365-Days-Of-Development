@@ -254,6 +254,40 @@ You do not need to master every language at once. Pick one primary language for 
 - Which topics are still weak?
 - What should I improve next month?
 - What will I build next?
+
+## Technical Interview Topics
+- Programming Fundamentals
+- OOP Concepts
+- Data Structures
+- Algorithms
+- DBMS
+- SQL
+- Operating Systems
+- Computer Networks
+- Computer Organization
+- Software Engineering
+
+## Common Interview Questions
+- Explain OOP principles.
+- Difference between Stack and Queue.
+- Difference between Array and Linked List.
+- Explain HashMap and HashSet.
+- What is recursion?
+- Explain time and space complexity.
+- What is normalization?
+- Explain ACID properties.
+- What is process vs thread?
+- Explain TCP vs UDP.
+- What is REST API?
+- Explain authentication vs authorization.
+
+## Interview Preparation Habits
+- Practice explaining code aloud.
+- Solve problems without assistance.
+- Participate in mock interviews.
+- Revise CS fundamentals.
+- Prepare project explanations.
+- Practice writing clean code.
 ## Golden Rule
 
 Learn → Practice → Build → Debug → Document → Revise → Repeat.
