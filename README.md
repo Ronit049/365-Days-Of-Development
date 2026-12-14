@@ -225,6 +225,35 @@ You do not need to master every language at once. Pick one primary language for 
 11. Focus on consistency rather than speed.
 12. Never stop experimenting with new technologies.
 
+# Monthly Coding Assessment
+
+## Programming Skills
+- [ ] I understand programming fundamentals.
+- [ ] I can write functions independently.
+- [ ] I can debug basic errors.
+- [ ] I understand OOP concepts.
+- [ ] I can work with files and APIs.
+
+## DSA Skills
+- [ ] I understand arrays and strings.
+- [ ] I can solve binary search problems.
+- [ ] I understand recursion.
+- [ ] I can implement trees and graphs.
+- [ ] I understand dynamic programming.
+
+## Development Skills
+- [ ] I can build a complete project.
+- [ ] I can use Git and GitHub.
+- [ ] I can work with databases.
+- [ ] I can create and consume APIs.
+- [ ] I can deploy an application.
+
+## Reflection
+- What did I learn this month?
+- What was my biggest achievement?
+- Which topics are still weak?
+- What should I improve next month?
+- What will I build next?
 ## Golden Rule
 
 Learn → Practice → Build → Debug → Document → Revise → Repeat.
